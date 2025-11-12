@@ -16,7 +16,7 @@ import {
 import { type ParsedGreetInstruction } from '../instructions';
 
 export const CRUD_PROGRAM_ADDRESS =
-  'JAVuBXeBZqXNtS73azhBDAoYaaAFfo4gWXoZe2e7Jf8H' as Address<'JAVuBXeBZqXNtS73azhBDAoYaaAFfo4gWXoZe2e7Jf8H'>;
+  'GHT6hRiJ1szVv4mkNn1HtvD2CjXMFMPGrpuxUJzHZTd' as Address<'GHT6hRiJ1szVv4mkNn1HtvD2CjXMFMPGrpuxUJzHZTd'>;
 
 export enum CRUDInstruction {
   Greet,
@@ -43,7 +43,7 @@ export function identifyCRUDInstruction(
 }
 
 export type ParsedCRUDInstruction<
-  TProgram extends string = 'JAVuBXeBZqXNtS73azhBDAoYaaAFfo4gWXoZe2e7Jf8H',
+  TProgram extends string = 'GHT6hRiJ1szVv4mkNn1HtvD2CjXMFMPGrpuxUJzHZTd',
 > = {
   instructionType: CRUDInstruction.Greet;
 } & ParsedGreetInstruction<TProgram>;

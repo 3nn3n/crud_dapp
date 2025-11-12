@@ -6,7 +6,7 @@ resolution = true
 skip-lint = false
 
 [programs.localnet]
-crud = "JAVuBXeBZqXNtS73azhBDAoYaaAFfo4gWXoZe2e7Jf8H"
+crud = "GHT6hRiJ1szVv4mkNn1HtvD2CjXMFMPGrpuxUJzHZTd"
 
 [registry]
 url = "https://api.apr.dev"
@@ -17,3 +17,4 @@ wallet = "~/.config/solana/id.json"
 
 [scripts]
 test = "vitest"
+"build:client" = "npx @coral-xyz/anchor-client-gen target/idl/crud.json --program-id GHT6hRiJ1szVv4mkNn1HtvD2CjXMFMPGrpuxUJzHZTd --output-dir src/client/js"
